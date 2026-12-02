@@ -49,6 +49,8 @@
 	<HugsLib_logs_shareConfirmTitle>Подтвердить</HugsLib_logs_shareConfirmTitle>
 	<HugsLib_logs_shareConfirmMessage>Опубликовать журнал событий?\n\nЭта операция загрузит журнал событий игры на общедоступный сервер. Это полезно когда нужно решить проблему с игрой с помощью окружающих или сообщить автору мода о неисправности.</HugsLib_logs_shareConfirmMessage>
 	<HugsLib_logs_publisherTitle>Публикация журнала</HugsLib_logs_publisherTitle>
+	<HugsLib_logs_github_token>Токен доступа GitHub</HugsLib_logs_github_token>
+	<HugsLib_logs_github_token_tip>Если указан токен, журналы публикуются от имени вашей учётной записи GitHub. Вставьте токен из раздела GitHub &gt; Settings &gt; Developer Settings &gt; Personal access tokens. Оставьте поле пустым, чтобы публиковать журналы от имени общей учётной записи HugsLib.\n\nЖурналы, опубликованные от имени вашей учётной записи, доступны другим только по ссылке.</HugsLib_logs_github_token_tip>
 	<HugsLib_logs_uploading>Загрузка {0}</HugsLib_logs_uploading>
 	<HugsLib_logs_shortening>Получение адреса {0}</HugsLib_logs_shortening>
 	<HugsLib_logs_uploaded>Загрузка завершена!</HugsLib_logs_uploaded>
